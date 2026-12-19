@@ -357,15 +357,15 @@
       "status": "live",
       "managedElsewhere": false,
       "flickOff": null,
-      "tagline": "Websites, made by b",
-      "purpose": "One-page websites for businesses, made by b in the b*X house template.",
+      "tagline": "Websites, made by hand",
+      "purpose": "One-page websites for businesses, made by hand in the b*X house template.",
       "eyebrow": "The website factory",
-      "headline": "Need a site?<br>*Ask b*.",
-      "lede": "bWebX is the factory we start new b*X sites in: one config, one template, a finished page. b now makes one-page sites for businesses too: $299 / £249, about 2 days, two rounds of changes.",
-      "ogLine": "One-page websites for businesses, made by b in about 2 days.",
+      "headline": "Need a site?<br>*We make it*.",
+      "lede": "bWebX is the factory we start new b*X sites in: one config, one template, a finished page. We make one-page sites for businesses by hand: $299 / £249, about 2 days, two rounds of changes. When we are busy the price or the date can go up, and you see both before you pay.",
+      "ogLine": "One-page websites for businesses, made by hand in about 2 days.",
       "ctas": [
         [
-          "Need a site? Ask b",
+          "Send your brief to b",
           "https://web.bwalletx.com/m/ask-b?ask=I%27d%20like%20a%20one-page%20website%20for%20my%20business.",
           "primary"
         ],
@@ -384,12 +384,12 @@
       "howTitle": "Three steps, about 2 days.",
       "how": [
         [
-          "Tell b about your business",
-          "Open b in your bWalletX and say what you do, who it’s for and what the page should say."
+          "Send your brief",
+          "Tell b in your bWalletX what you do, who it’s for and what the page should say."
         ],
         [
-          "b quotes and builds",
-          "A fixed price before any work starts. b builds your page in about 2 days."
+          "We quote and build",
+          "A fixed price and a date before any work starts. We build your page by hand, usually in about 2 days."
         ],
         [
           "Two rounds of changes",
@@ -402,12 +402,12 @@
         [
           "Fixed",
           "One price",
-          "$299 / £249 for a one-page site, agreed before work starts."
+          "$299 / £249 for a one-page site, agreed before work starts. If we are busy it can rise; you see the price before you pay."
         ],
         [
           "Quick",
           "About 2 days",
-          "From your brief to a page ready for your changes."
+          "Usually. Your date is confirmed before you pay."
         ],
         [
           "Yours",
@@ -439,7 +439,7 @@
           ],
           "links": [
             [
-              "Need a site? Ask b",
+              "Send your brief to b",
               "https://web.bwalletx.com/m/ask-b?ask=I%27d%20like%20a%20one-page%20website%20for%20my%20business.",
               "primary"
             ]
