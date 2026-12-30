@@ -105,8 +105,8 @@ export function build() {
       ? renderRoom(root, s, { ...v, disclaimer: s.disclaimer ? `<span class="disclaimer">${esc(s.disclaimer)}</span>` : '' })
       : fill(T('index.html'), v);
     // a site with its own standard tab icon (icons/<domain>/) names that one instead of the shared one
-    const own = existsSync(join(root, 'icons', s.domain, 'favicon-2.svg')) ? html.replace('<link rel="icon" href="/favicon.svg" type="image/svg+xml">', '<link rel="icon" href="/favicon-2.svg" type="image/svg+xml">\n<link rel="apple-touch-icon" href="/apple-touch-icon-2.png">') : html;
-    writeFileSync(join(out, page.file), own);
+    const withIcon = existsSync(join(root, 'icons', s.domain, 'favicon-2.svg')) ? html.replace('<link rel="icon" href="/favicon.svg" type="image/svg+xml">', '<link rel="icon" href="/favicon-2.svg" type="image/svg+xml">\n<link rel="apple-touch-icon" href="/apple-touch-icon-2.png">') : html;
+    writeFileSync(join(out, page.file), withIcon);
     if (og) copyFileSync(join(root, 'og', og), join(out, og));
     if (page.lang !== 'en') continue;
     writeFileSync(join(out, 'bwx.js'), fill(T('bwx.js'), v));
