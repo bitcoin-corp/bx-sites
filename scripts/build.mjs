@@ -104,7 +104,9 @@ export function build() {
     const html = page.lang === 'en' && existsSync(own) ? readFileSync(own, 'utf8') : s.room
       ? renderRoom(root, s, { ...v, disclaimer: s.disclaimer ? `<span class="disclaimer">${esc(s.disclaimer)}</span>` : '' })
       : fill(T('index.html'), v);
-    writeFileSync(join(out, page.file), html);
+    // a site with its own standard tab icon (icons/<domain>/) names that one instead of the shared one
+    const own = existsSync(join(root, 'icons', s.domain, 'favicon-2.svg')) ? html.replace('<link rel="icon" href="/favicon.svg" type="image/svg+xml">', '<link rel="icon" href="/favicon-2.svg" type="image/svg+xml">\n<link rel="apple-touch-icon" href="/apple-touch-icon-2.png">') : html;
+    writeFileSync(join(out, page.file), own);
     if (og) copyFileSync(join(root, 'og', og), join(out, og));
     if (page.lang !== 'en') continue;
     writeFileSync(join(out, 'bwx.js'), fill(T('bwx.js'), v));
