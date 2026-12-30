@@ -111,6 +111,8 @@ export function build() {
     for (const f of ['_auth.js', 'challenge.js', 'verify.js', 'session.js']) writeFileSync(join(out, 'api', 'bwalletx', f), fill(T('api/' + f), v));
     copyFileSync(join(root, 'templates', 'logo.svg'), join(out, 'logo.svg'));
     copyFileSync(join(root, 'templates', 'favicon.svg'), join(out, 'favicon.svg'));
+    // the family's standard tab icon, where a site has one (icons/<domain>/)
+    for (const f of ['favicon-2.svg', 'apple-touch-icon-2.png']) if (existsSync(join(root, 'icons', s.domain, f))) copyFileSync(join(root, 'icons', s.domain, f), join(out, f));
     // self-hosted photos for this site (room example carousel); credits in templates/photos/CREDITS.json
     const photos = join(root, 'templates', 'photos', s.domain);
     if (existsSync(photos)) {
