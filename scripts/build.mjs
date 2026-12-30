@@ -99,7 +99,9 @@ export function build() {
     const out = join(dist, s.domain);
     mkdirSync(join(out, 'api', 'bwalletx'), { recursive: true });
     // `room` sites get the full family landing layout (templates/room.html via scripts/room.mjs)
-    const html = s.room
+    // pages/<domain>.html, when there is one, is the finished English page (its top comes from bofficex-menu/hero/build.py)
+    const own = join(root, 'pages', s.domain + '.html');
+    const html = page.lang === 'en' && existsSync(own) ? readFileSync(own, 'utf8') : s.room
       ? renderRoom(root, s, { ...v, disclaimer: s.disclaimer ? `<span class="disclaimer">${esc(s.disclaimer)}</span>` : '' })
       : fill(T('index.html'), v);
     writeFileSync(join(out, page.file), html);
